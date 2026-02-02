@@ -1,0 +1,19 @@
+[project]
+name = "photo-unstacker"
+version = "0.1.0"
+description = "Unstack photos with same filename but different capture times for PhotoPrism import"
+requires-python = ">=3.13"
+dependencies = [
+    "pyexiftool>=0.5.6",
+]
+
+[project.scripts]
+photo-unstacker = "photo_unstacker.main:main"
+
+[tool.uv]
+package = true
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.2",
+]
