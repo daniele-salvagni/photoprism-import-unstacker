@@ -4,7 +4,7 @@ Prepare photos for PhotoPrism import by unstacking files that share the same bas
 
 PhotoPrism stacks files with the same base name. This is useful when files belong together (e.g., Live Photos, RAW+JPEG pairs). But when unrelated files share a name (e.g., `IMG_1234.jpg` from different dates), they get incorrectly stacked. This tool moves them into subfolders so PhotoPrism treats them separately, while keeping files taken at the same moment together.
 
-⚠️ Only tested with iOS/iCloud photo exports (`.HEIC`/`.MOV`). Not all kinds of exif tags are supported, so run it without `--execute` and check if there are any issues. If implementing other formats, pay careful attention to timezones.
+> ️ Only tested with iOS/iCloud photo exports (`.HEIC/.MOV`). Not all kinds of exif tags are supported, so run it without `--execute` and check if there are any issues. If implementing other formats, pay careful attention to timezones.
 
 ## Requirements
 
